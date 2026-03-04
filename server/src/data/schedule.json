@@ -1,0 +1,1778 @@
+{
+    "weeks": [
+        {
+            "id": 1,
+            "title": "Fundamentos & Fluidez",
+            "subtitle": "Swiss Army Knife",
+            "dateRange": "05-11 Jan",
+            "goal": "Voltar ao ritmo, ganhar fluidez de terminal",
+            "focus": [
+                "Terminal",
+                "curl/wget/grep",
+                "Parsing",
+                "Enumeração básica"
+            ],
+            "labsTarget": "4-5 labs",
+            "owasp": [
+                "INTRO",
+                "CONF"
+            ],
+            "color": "#FFD54F",
+            "days": [
+                {
+                    "dayOfWeek": "Segunda",
+                    "date": "05/01",
+                    "revision": "Início do planejamento",
+                    "lab": "Preparação do ambiente",
+                    "evening": "Evangelismo 19:30",
+                    "labType": "light",
+                    "completed": false,
+                    "schedule": [
+                        {
+                            "time": "06:30-09:00",
+                            "activity": "Treino + Devocional",
+                            "icon": "💪"
+                        },
+                        {
+                            "time": "09:00-12:00",
+                            "activity": "Preparação do ambiente de estudo",
+                            "icon": "🖥️"
+                        },
+                        {
+                            "time": "12:00-14:00",
+                            "activity": "Almoço + Descanso",
+                            "icon": "🏠"
+                        },
+                        {
+                            "time": "14:00-17:00",
+                            "activity": "Organização e planejamento",
+                            "icon": "📝"
+                        },
+                        {
+                            "time": "17:00-18:00",
+                            "activity": "Pausa total",
+                            "icon": "☕"
+                        },
+                        {
+                            "time": "18:00-19:00",
+                            "activity": "Inglês",
+                            "icon": "🇺🇸"
+                        },
+                        {
+                            "time": "19:30-21:00",
+                            "activity": "Evangelismo",
+                            "icon": "⛪"
+                        }
+                    ]
+                },
+                {
+                    "dayOfWeek": "Terça",
+                    "date": "06/01",
+                    "revision": "Swiss Army Knife: curl, wget, grep",
+                    "lab": "Enumeração HTTP básica",
+                    "evening": "Escola Bíblica 19:30",
+                    "labType": "easy",
+                    "completed": false,
+                    "schedule": [
+                        {
+                            "time": "06:30-09:00",
+                            "activity": "Treino + Devocional",
+                            "icon": "💪"
+                        },
+                        {
+                            "time": "09:00-10:30",
+                            "activity": "curl, wget, grep",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "10:30-12:00",
+                            "activity": "Parsing de respostas HTTP",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "12:00-14:00",
+                            "activity": "Almoço + Descanso",
+                            "icon": "🏠"
+                        },
+                        {
+                            "time": "14:00-17:00",
+                            "activity": "Lab DCPT: enumeração HTTP básica",
+                            "icon": "💻"
+                        },
+                        {
+                            "time": "17:00-18:00",
+                            "activity": "Pausa total",
+                            "icon": "☕"
+                        },
+                        {
+                            "time": "18:00-19:00",
+                            "activity": "Inglês (vocabulário + listening)",
+                            "icon": "🇺🇸"
+                        },
+                        {
+                            "time": "19:30-21:00",
+                            "activity": "Escola Bíblica",
+                            "icon": "📖"
+                        }
+                    ]
+                },
+                {
+                    "dayOfWeek": "Quarta",
+                    "date": "07/01",
+                    "revision": "awk, sed, pipes",
+                    "lab": "Service discovery",
+                    "evening": "Vinha do Mestre 20:20",
+                    "labType": "easy",
+                    "completed": false,
+                    "schedule": [
+                        {
+                            "time": "06:30-09:00",
+                            "activity": "Treino + Devocional",
+                            "icon": "💪"
+                        },
+                        {
+                            "time": "09:00-10:30",
+                            "activity": "awk, sed, pipes",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "10:30-12:00",
+                            "activity": "Combinar ferramentas (pipeline)",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "12:00-14:00",
+                            "activity": "Almoço + Descanso",
+                            "icon": "🏠"
+                        },
+                        {
+                            "time": "14:00-17:00",
+                            "activity": "Lab DCPT: descoberta de serviços",
+                            "icon": "💻"
+                        },
+                        {
+                            "time": "17:00-18:00",
+                            "activity": "Pausa total",
+                            "icon": "☕"
+                        },
+                        {
+                            "time": "18:00-19:00",
+                            "activity": "Inglês",
+                            "icon": "🇺🇸"
+                        },
+                        {
+                            "time": "20:20-21:30",
+                            "activity": "Vinha do Mestre",
+                            "icon": "⛪"
+                        }
+                    ]
+                },
+                {
+                    "dayOfWeek": "Quinta",
+                    "date": "08/01",
+                    "revision": "jq, bash tricks",
+                    "lab": "Enumeração manual completa",
+                    "evening": "OWASP (INTRO + CONF)",
+                    "labType": "medium",
+                    "completed": false,
+                    "schedule": [
+                        {
+                            "time": "06:30-09:00",
+                            "activity": "Treino + Devocional",
+                            "icon": "💪"
+                        },
+                        {
+                            "time": "09:00-10:30",
+                            "activity": "jq, bash tricks",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "10:30-12:00",
+                            "activity": "Automatizar tarefas (one-liners)",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "12:00-14:00",
+                            "activity": "Almoço + Descanso",
+                            "icon": "🏠"
+                        },
+                        {
+                            "time": "14:00-17:00",
+                            "activity": "Lab DCPT: enumeração manual completa",
+                            "icon": "💻"
+                        },
+                        {
+                            "time": "17:00-18:00",
+                            "activity": "Pausa total",
+                            "icon": "☕"
+                        },
+                        {
+                            "time": "18:00-19:00",
+                            "activity": "Inglês",
+                            "icon": "🇺🇸"
+                        },
+                        {
+                            "time": "19:00-20:00",
+                            "activity": "OWASP WSTG (INTRO + CONF)",
+                            "icon": "🔐"
+                        }
+                    ]
+                },
+                {
+                    "dayOfWeek": "Sexta",
+                    "date": "09/01",
+                    "revision": "netcat, redirecionamento, stdin/stdout",
+                    "lab": "Enumeração com restrição",
+                    "evening": "Culto 20:00",
+                    "labType": "medium",
+                    "completed": false,
+                    "schedule": [
+                        {
+                            "time": "06:30-09:00",
+                            "activity": "Treino + Devocional",
+                            "icon": "💪"
+                        },
+                        {
+                            "time": "09:00-10:30",
+                            "activity": "netcat, redirecionamento",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "10:30-12:00",
+                            "activity": "Testes locais (mock)",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "12:00-14:00",
+                            "activity": "Almoço + Descanso",
+                            "icon": "🏠"
+                        },
+                        {
+                            "time": "14:00-17:00",
+                            "activity": "Lab DCPT: enumeração com restrição",
+                            "icon": "💻"
+                        },
+                        {
+                            "time": "17:00-18:00",
+                            "activity": "Pausa total",
+                            "icon": "☕"
+                        },
+                        {
+                            "time": "18:00-19:00",
+                            "activity": "Inglês",
+                            "icon": "🇺🇸"
+                        },
+                        {
+                            "time": "20:00-21:15",
+                            "activity": "Culto",
+                            "icon": "⛪"
+                        }
+                    ]
+                },
+                {
+                    "dayOfWeek": "Sábado",
+                    "date": "10/01",
+                    "revision": "Consolidação Swiss Army Knife",
+                    "lab": "Repetir 1 lab sem notas",
+                    "evening": "Culto de jovens 20:00",
+                    "labType": "review",
+                    "completed": false,
+                    "schedule": [
+                        {
+                            "time": "06:30-09:00",
+                            "activity": "Treino leve + Devocional",
+                            "icon": "💪"
+                        },
+                        {
+                            "time": "09:00-11:00",
+                            "activity": "Revisão geral Swiss Army Knife",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "11:00-12:00",
+                            "activity": "Organizar anotações",
+                            "icon": "📝"
+                        },
+                        {
+                            "time": "12:00-14:00",
+                            "activity": "Almoço + Descanso",
+                            "icon": "🏠"
+                        },
+                        {
+                            "time": "14:00-17:00",
+                            "activity": "Lab DCPT: repetir sem notas/ajuda",
+                            "icon": "💻"
+                        },
+                        {
+                            "time": "Tarde",
+                            "activity": "Descanso + anotar gaps",
+                            "icon": "📝"
+                        },
+                        {
+                            "time": "20:00",
+                            "activity": "Culto de jovens",
+                            "icon": "⛪"
+                        }
+                    ]
+                },
+                {
+                    "dayOfWeek": "Domingo",
+                    "date": "11/01",
+                    "isRestDay": true,
+                    "revision": "Descanso total",
+                    "lab": "—",
+                    "evening": "Culto 19:15",
+                    "labType": "rest",
+                    "completed": false,
+                    "schedule": [
+                        {
+                            "time": "Manhã",
+                            "activity": "Descanso",
+                            "icon": "😴"
+                        },
+                        {
+                            "time": "Tarde",
+                            "activity": "Tempo com pais",
+                            "icon": "👨‍👩‍👦"
+                        },
+                        {
+                            "time": "19:15",
+                            "activity": "Culto",
+                            "icon": "⛪"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "title": "Information Gathering",
+            "subtitle": "Business, Infra e Web Recon",
+            "dateRange": "12-18 Jan",
+            "goal": "Enxergar superfície de ataque sem checklist",
+            "focus": [
+                "Business Recon",
+                "Infra Recon",
+                "Web Recon",
+                "OSINT"
+            ],
+            "labsTarget": "5-6 labs",
+            "owasp": [
+                "INFO"
+            ],
+            "color": "#FFC107",
+            "days": [
+                {
+                    "dayOfWeek": "Segunda",
+                    "date": "12/01",
+                    "revision": "Info Gathering – Business",
+                    "lab": "Footprinting e descoberta inicial",
+                    "evening": "Evangelismo 19:30",
+                    "labType": "medium",
+                    "completed": false,
+                    "schedule": [
+                        {
+                            "time": "06:30-09:00",
+                            "activity": "Treino + Devocional",
+                            "icon": "💪"
+                        },
+                        {
+                            "time": "09:00-10:30",
+                            "activity": "Business recon, footprinting",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "10:30-12:00",
+                            "activity": "OSINT aplicado ao pentest",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "12:00-14:00",
+                            "activity": "Almoço + Descanso",
+                            "icon": "🏠"
+                        },
+                        {
+                            "time": "14:00-17:00",
+                            "activity": "Lab DCPT: footprinting",
+                            "icon": "💻"
+                        },
+                        {
+                            "time": "17:00-18:00",
+                            "activity": "Pausa total",
+                            "icon": "☕"
+                        },
+                        {
+                            "time": "18:00-19:00",
+                            "activity": "Inglês",
+                            "icon": "🇺🇸"
+                        },
+                        {
+                            "time": "19:30-21:00",
+                            "activity": "Evangelismo",
+                            "icon": "⛪"
+                        }
+                    ]
+                },
+                {
+                    "dayOfWeek": "Terça",
+                    "date": "13/01",
+                    "revision": "Info Gathering – Infra (DNS, serviços)",
+                    "lab": "Enumeração de infra",
+                    "evening": "Escola Bíblica 19:30",
+                    "labType": "medium",
+                    "completed": false,
+                    "schedule": [
+                        {
+                            "time": "06:30-09:00",
+                            "activity": "Treino + Devocional",
+                            "icon": "💪"
+                        },
+                        {
+                            "time": "09:00-10:30",
+                            "activity": "Infra: DNS, serviços, portas",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "10:30-12:00",
+                            "activity": "Enumeração manual de infra",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "12:00-14:00",
+                            "activity": "Almoço + Descanso",
+                            "icon": "🏠"
+                        },
+                        {
+                            "time": "14:00-17:00",
+                            "activity": "Lab DCPT: enumeração de infra",
+                            "icon": "💻"
+                        },
+                        {
+                            "time": "17:00-18:00",
+                            "activity": "Pausa total",
+                            "icon": "☕"
+                        },
+                        {
+                            "time": "18:00-19:00",
+                            "activity": "Inglês",
+                            "icon": "🇺🇸"
+                        },
+                        {
+                            "time": "19:30-21:00",
+                            "activity": "Escola Bíblica",
+                            "icon": "📖"
+                        }
+                    ]
+                },
+                {
+                    "dayOfWeek": "Quarta",
+                    "date": "14/01",
+                    "revision": "Info Gathering – Web (endpoints, tech)",
+                    "lab": "Web enum avançada",
+                    "evening": "Vinha do Mestre 20:20",
+                    "labType": "hard",
+                    "completed": false,
+                    "schedule": [
+                        {
+                            "time": "06:30-09:00",
+                            "activity": "Treino + Devocional",
+                            "icon": "💪"
+                        },
+                        {
+                            "time": "09:00-10:30",
+                            "activity": "Web: endpoints, tecnologias, rotas",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "10:30-12:00",
+                            "activity": "Mapeamento manual de aplicação",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "12:00-14:00",
+                            "activity": "Almoço + Descanso",
+                            "icon": "🏠"
+                        },
+                        {
+                            "time": "14:00-17:00",
+                            "activity": "Lab DCPT: web enum avançada",
+                            "icon": "💻"
+                        },
+                        {
+                            "time": "17:00-18:00",
+                            "activity": "Pausa total",
+                            "icon": "☕"
+                        },
+                        {
+                            "time": "18:00-19:00",
+                            "activity": "Inglês",
+                            "icon": "🇺🇸"
+                        },
+                        {
+                            "time": "20:20-21:30",
+                            "activity": "Vinha do Mestre",
+                            "icon": "⛪"
+                        }
+                    ]
+                },
+                {
+                    "dayOfWeek": "Quinta",
+                    "date": "15/01",
+                    "revision": "Headers, parâmetros, cookies, tokens",
+                    "lab": "Recon manual profundo",
+                    "evening": "OWASP (INFO)",
+                    "labType": "medium",
+                    "completed": false,
+                    "schedule": [
+                        {
+                            "time": "06:30-09:00",
+                            "activity": "Treino + Devocional",
+                            "icon": "💪"
+                        },
+                        {
+                            "time": "09:00-10:30",
+                            "activity": "Headers, parâmetros, cookies",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "10:30-12:00",
+                            "activity": "Análise manual de requisições",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "12:00-14:00",
+                            "activity": "Almoço + Descanso",
+                            "icon": "🏠"
+                        },
+                        {
+                            "time": "14:00-17:00",
+                            "activity": "Lab DCPT: recon manual profundo",
+                            "icon": "💻"
+                        },
+                        {
+                            "time": "17:00-18:00",
+                            "activity": "Pausa total",
+                            "icon": "☕"
+                        },
+                        {
+                            "time": "18:00-19:00",
+                            "activity": "Inglês",
+                            "icon": "🇺🇸"
+                        },
+                        {
+                            "time": "19:00-20:00",
+                            "activity": "OWASP WSTG (INFO)",
+                            "icon": "🔐"
+                        }
+                    ]
+                },
+                {
+                    "dayOfWeek": "Sexta",
+                    "date": "16/01",
+                    "revision": "Consolidação de Recon",
+                    "lab": "Recon completo sem scanner",
+                    "evening": "Culto 20:00",
+                    "labType": "review",
+                    "completed": false,
+                    "schedule": [
+                        {
+                            "time": "06:30-09:00",
+                            "activity": "Treino + Devocional",
+                            "icon": "💪"
+                        },
+                        {
+                            "time": "09:00-11:00",
+                            "activity": "Revisão geral: recon → hipótese → exploração",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "11:00-12:00",
+                            "activity": "Revisar erros dos labs",
+                            "icon": "📝"
+                        },
+                        {
+                            "time": "12:00-14:00",
+                            "activity": "Almoço + Descanso",
+                            "icon": "🏠"
+                        },
+                        {
+                            "time": "14:00-17:00",
+                            "activity": "Lab DCPT: recon completo sem scanner",
+                            "icon": "💻"
+                        },
+                        {
+                            "time": "17:00-18:00",
+                            "activity": "Pausa total",
+                            "icon": "☕"
+                        },
+                        {
+                            "time": "20:00-21:15",
+                            "activity": "Culto",
+                            "icon": "⛪"
+                        }
+                    ]
+                },
+                {
+                    "dayOfWeek": "Sábado",
+                    "date": "17/01",
+                    "revision": "Revisão leve + gaps",
+                    "lab": "Opcional",
+                    "evening": "Culto de jovens 20:00",
+                    "labType": "light",
+                    "completed": false,
+                    "schedule": [
+                        {
+                            "time": "09:00-10:30",
+                            "activity": "Revisão leve",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "10:30-12:00",
+                            "activity": "Anotar gaps",
+                            "icon": "📝"
+                        },
+                        {
+                            "time": "Tarde",
+                            "activity": "Livre",
+                            "icon": "🎮"
+                        },
+                        {
+                            "time": "20:00",
+                            "activity": "Culto de jovens",
+                            "icon": "⛪"
+                        }
+                    ]
+                },
+                {
+                    "dayOfWeek": "Domingo",
+                    "date": "18/01",
+                    "isRestDay": true,
+                    "revision": "Descanso",
+                    "lab": "—",
+                    "evening": "Culto 19:15",
+                    "labType": "rest",
+                    "completed": false,
+                    "schedule": [
+                        {
+                            "time": "Manhã",
+                            "activity": "Descanso",
+                            "icon": "😴"
+                        },
+                        {
+                            "time": "Tarde",
+                            "activity": "Tempo com pais",
+                            "icon": "👨‍👩‍👦"
+                        },
+                        {
+                            "time": "19:15",
+                            "activity": "Culto",
+                            "icon": "⛪"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "title": "Scanning, Enumeração e Senhas",
+            "subtitle": "Evasão e Persistência",
+            "dateRange": "19-25 Jan",
+            "goal": "Não travar quando scan falha",
+            "focus": [
+                "IDS/IPS Evasion",
+                "Enumeração de serviços",
+                "Ataques de senha",
+                "Adaptação"
+            ],
+            "labsTarget": "6-7 labs",
+            "owasp": [
+                "ATHN",
+                "ATHZ"
+            ],
+            "color": "#FFA000",
+            "days": [
+                {
+                    "dayOfWeek": "Segunda",
+                    "date": "19/01",
+                    "revision": "Técnicas de evasão IDS/IPS",
+                    "lab": "Scan com restrições",
+                    "evening": "Evangelismo 19:30",
+                    "labType": "hard",
+                    "completed": false,
+                    "schedule": [
+                        {
+                            "time": "06:30-09:00",
+                            "activity": "Treino + Devocional",
+                            "icon": "💪"
+                        },
+                        {
+                            "time": "09:00-10:30",
+                            "activity": "Evasão IDS/IPS, timing, fragmentação",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "10:30-12:00",
+                            "activity": "Ajuste de scanners, abordagem manual",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "12:00-14:00",
+                            "activity": "Almoço + Descanso",
+                            "icon": "🏠"
+                        },
+                        {
+                            "time": "14:00-17:00",
+                            "activity": "Lab DCPT: scan com restrições",
+                            "icon": "💻"
+                        },
+                        {
+                            "time": "17:00-18:00",
+                            "activity": "Pausa total",
+                            "icon": "☕"
+                        },
+                        {
+                            "time": "18:00-19:00",
+                            "activity": "Inglês",
+                            "icon": "🇺🇸"
+                        },
+                        {
+                            "time": "19:30-21:00",
+                            "activity": "Evangelismo",
+                            "icon": "⛪"
+                        }
+                    ]
+                },
+                {
+                    "dayOfWeek": "Terça",
+                    "date": "20/01",
+                    "revision": "Enumeração de serviços (FTP, SMB, SSH)",
+                    "lab": "Enumeração restrita de serviço",
+                    "evening": "Escola Bíblica 19:30",
+                    "labType": "hard",
+                    "completed": false,
+                    "schedule": [
+                        {
+                            "time": "06:30-09:00",
+                            "activity": "Treino + Devocional",
+                            "icon": "💪"
+                        },
+                        {
+                            "time": "09:00-10:30",
+                            "activity": "Enumeração: FTP, SMB, HTTP, SSH",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "10:30-12:00",
+                            "activity": "Banners, padrões, respostas sutis",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "12:00-14:00",
+                            "activity": "Almoço + Descanso",
+                            "icon": "🏠"
+                        },
+                        {
+                            "time": "14:00-17:00",
+                            "activity": "Lab DCPT: enumeração restrita",
+                            "icon": "💻"
+                        },
+                        {
+                            "time": "17:00-18:00",
+                            "activity": "Pausa total",
+                            "icon": "☕"
+                        },
+                        {
+                            "time": "18:00-19:00",
+                            "activity": "Inglês",
+                            "icon": "🇺🇸"
+                        },
+                        {
+                            "time": "19:30-21:00",
+                            "activity": "Escola Bíblica",
+                            "icon": "📖"
+                        }
+                    ]
+                },
+                {
+                    "dayOfWeek": "Quarta",
+                    "date": "21/01",
+                    "revision": "Ataques de senha (online vs offline)",
+                    "lab": "Brute-force consciente",
+                    "evening": "Vinha do Mestre 20:20",
+                    "labType": "hard",
+                    "completed": false,
+                    "schedule": [
+                        {
+                            "time": "06:30-09:00",
+                            "activity": "Treino + Devocional",
+                            "icon": "💪"
+                        },
+                        {
+                            "time": "09:00-10:30",
+                            "activity": "Ataques online vs offline, wordlists",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "10:30-12:00",
+                            "activity": "Reutilização de credenciais",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "12:00-14:00",
+                            "activity": "Almoço + Descanso",
+                            "icon": "🏠"
+                        },
+                        {
+                            "time": "14:00-17:00",
+                            "activity": "Lab DCPT: brute-force consciente",
+                            "icon": "💻"
+                        },
+                        {
+                            "time": "17:00-18:00",
+                            "activity": "Pausa total",
+                            "icon": "☕"
+                        },
+                        {
+                            "time": "18:00-19:00",
+                            "activity": "Inglês",
+                            "icon": "🇺🇸"
+                        },
+                        {
+                            "time": "20:20-21:30",
+                            "activity": "Vinha do Mestre",
+                            "icon": "⛪"
+                        }
+                    ]
+                },
+                {
+                    "dayOfWeek": "Quinta",
+                    "date": "22/01",
+                    "revision": "Enumeração combinada",
+                    "lab": "Cenário com múltiplas barreiras",
+                    "evening": "OWASP (ATHN/ATHZ)",
+                    "labType": "hard",
+                    "completed": false,
+                    "schedule": [
+                        {
+                            "time": "06:30-09:00",
+                            "activity": "Treino + Devocional",
+                            "icon": "💪"
+                        },
+                        {
+                            "time": "09:00-10:30",
+                            "activity": "Combinar: scan + enum + credenciais",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "10:30-12:00",
+                            "activity": "Criar fluxo mental de enumeração",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "12:00-14:00",
+                            "activity": "Almoço + Descanso",
+                            "icon": "🏠"
+                        },
+                        {
+                            "time": "14:00-17:00",
+                            "activity": "Lab DCPT: múltiplas barreiras",
+                            "icon": "💻"
+                        },
+                        {
+                            "time": "17:00-18:00",
+                            "activity": "Pausa total",
+                            "icon": "☕"
+                        },
+                        {
+                            "time": "18:00-19:00",
+                            "activity": "Inglês",
+                            "icon": "🇺🇸"
+                        },
+                        {
+                            "time": "19:00-20:00",
+                            "activity": "OWASP WSTG (ATHN/ATHZ)",
+                            "icon": "🔐"
+                        }
+                    ]
+                },
+                {
+                    "dayOfWeek": "Sexta",
+                    "date": "23/01",
+                    "revision": "Consolidação",
+                    "lab": "Repetir 1 lab sem notas",
+                    "evening": "Culto 20:00",
+                    "labType": "review",
+                    "completed": false,
+                    "schedule": [
+                        {
+                            "time": "06:30-09:00",
+                            "activity": "Treino + Devocional",
+                            "icon": "💪"
+                        },
+                        {
+                            "time": "09:00-11:00",
+                            "activity": "Revisão geral da semana",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "11:00-12:00",
+                            "activity": "Listar erros recorrentes",
+                            "icon": "📝"
+                        },
+                        {
+                            "time": "12:00-14:00",
+                            "activity": "Almoço + Descanso",
+                            "icon": "🏠"
+                        },
+                        {
+                            "time": "14:00-17:00",
+                            "activity": "Lab DCPT: repetir sem notas",
+                            "icon": "💻"
+                        },
+                        {
+                            "time": "17:00-18:00",
+                            "activity": "Pausa total",
+                            "icon": "☕"
+                        },
+                        {
+                            "time": "20:00-21:15",
+                            "activity": "Culto",
+                            "icon": "⛪"
+                        }
+                    ]
+                },
+                {
+                    "dayOfWeek": "Sábado",
+                    "date": "24/01",
+                    "revision": "Revisão leve",
+                    "lab": "Opcional",
+                    "evening": "Culto de jovens 20:00",
+                    "labType": "light",
+                    "completed": false,
+                    "schedule": [
+                        {
+                            "time": "09:00-10:30",
+                            "activity": "Revisão leve",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "10:30-12:00",
+                            "activity": "Anotar gaps",
+                            "icon": "📝"
+                        },
+                        {
+                            "time": "Tarde",
+                            "activity": "Livre",
+                            "icon": "🎮"
+                        },
+                        {
+                            "time": "20:00",
+                            "activity": "Culto de jovens",
+                            "icon": "⛪"
+                        }
+                    ]
+                },
+                {
+                    "dayOfWeek": "Domingo",
+                    "date": "25/01",
+                    "isRestDay": true,
+                    "revision": "Descanso",
+                    "lab": "—",
+                    "evening": "Culto 19:15",
+                    "labType": "rest",
+                    "completed": false,
+                    "schedule": [
+                        {
+                            "time": "Manhã",
+                            "activity": "Descanso",
+                            "icon": "😴"
+                        },
+                        {
+                            "time": "Tarde",
+                            "activity": "Tempo com pais",
+                            "icon": "👨‍👩‍👦"
+                        },
+                        {
+                            "time": "19:15",
+                            "activity": "Culto",
+                            "icon": "⛪"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "title": "Pentest Web & Pós-Exploração",
+            "subtitle": "Fechar Cadeia de Ataque",
+            "dateRange": "26 Jan - 01 Fev",
+            "goal": "Pensar como avaliador, executar cadeias completas",
+            "focus": [
+                "SQLi",
+                "XSS",
+                "LFI",
+                "Privesc Linux",
+                "Pós-exploração"
+            ],
+            "labsTarget": "6-7 labs",
+            "owasp": [
+                "INPV"
+            ],
+            "color": "#FF8F00",
+            "days": [
+                {
+                    "dayOfWeek": "Segunda",
+                    "date": "26/01",
+                    "revision": "SQL Injection (pensamento, não payload)",
+                    "lab": "SQLi real",
+                    "evening": "Evangelismo 19:30",
+                    "labType": "hard",
+                    "completed": false,
+                    "schedule": [
+                        {
+                            "time": "06:30-09:00",
+                            "activity": "Treino + Devocional",
+                            "icon": "💪"
+                        },
+                        {
+                            "time": "09:00-10:30",
+                            "activity": "SQLi: identificação, impacto",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "10:30-12:00",
+                            "activity": "Construir exploração mentalmente",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "12:00-14:00",
+                            "activity": "Almoço + Descanso",
+                            "icon": "🏠"
+                        },
+                        {
+                            "time": "14:00-17:00",
+                            "activity": "Lab DCPT: SQLi real",
+                            "icon": "💻"
+                        },
+                        {
+                            "time": "17:00-18:00",
+                            "activity": "Pausa total",
+                            "icon": "☕"
+                        },
+                        {
+                            "time": "18:00-19:00",
+                            "activity": "Inglês",
+                            "icon": "🇺🇸"
+                        },
+                        {
+                            "time": "19:30-21:00",
+                            "activity": "Evangelismo",
+                            "icon": "⛪"
+                        }
+                    ]
+                },
+                {
+                    "dayOfWeek": "Terça",
+                    "date": "27/01",
+                    "revision": "XSS, LFI, falhas de input",
+                    "lab": "Exploração web real",
+                    "evening": "Escola Bíblica 19:30",
+                    "labType": "hard",
+                    "completed": false,
+                    "schedule": [
+                        {
+                            "time": "06:30-09:00",
+                            "activity": "Treino + Devocional",
+                            "icon": "💪"
+                        },
+                        {
+                            "time": "09:00-10:30",
+                            "activity": "XSS / LFI: contexto e exploração",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "10:30-12:00",
+                            "activity": "Decidir quando falha é útil",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "12:00-14:00",
+                            "activity": "Almoço + Descanso",
+                            "icon": "🏠"
+                        },
+                        {
+                            "time": "14:00-17:00",
+                            "activity": "Lab DCPT: exploração web",
+                            "icon": "💻"
+                        },
+                        {
+                            "time": "17:00-18:00",
+                            "activity": "Pausa total",
+                            "icon": "☕"
+                        },
+                        {
+                            "time": "18:00-19:00",
+                            "activity": "Inglês",
+                            "icon": "🇺🇸"
+                        },
+                        {
+                            "time": "19:30-21:00",
+                            "activity": "Escola Bíblica",
+                            "icon": "📖"
+                        }
+                    ]
+                },
+                {
+                    "dayOfWeek": "Quarta",
+                    "date": "28/01",
+                    "revision": "Privilege Escalation Linux",
+                    "lab": "Escalar privilégio",
+                    "evening": "Vinha do Mestre 20:20",
+                    "labType": "hard",
+                    "completed": false,
+                    "schedule": [
+                        {
+                            "time": "06:30-09:00",
+                            "activity": "Treino + Devocional",
+                            "icon": "💪"
+                        },
+                        {
+                            "time": "09:00-10:30",
+                            "activity": "Privesc Linux: leitura de sistema",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "10:30-12:00",
+                            "activity": "Montar fluxo mental de privesc",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "12:00-14:00",
+                            "activity": "Almoço + Descanso",
+                            "icon": "🏠"
+                        },
+                        {
+                            "time": "14:00-17:00",
+                            "activity": "Lab DCPT: escalar privilégio",
+                            "icon": "💻"
+                        },
+                        {
+                            "time": "17:00-18:00",
+                            "activity": "Pausa total",
+                            "icon": "☕"
+                        },
+                        {
+                            "time": "18:00-19:00",
+                            "activity": "Inglês",
+                            "icon": "🇺🇸"
+                        },
+                        {
+                            "time": "20:20-21:30",
+                            "activity": "Vinha do Mestre",
+                            "icon": "⛪"
+                        }
+                    ]
+                },
+                {
+                    "dayOfWeek": "Quinta",
+                    "date": "29/01",
+                    "revision": "Pós-exploração (coleta, persistência)",
+                    "lab": "Cadeia completa",
+                    "evening": "OWASP (INPV)",
+                    "labType": "hard",
+                    "completed": false,
+                    "schedule": [
+                        {
+                            "time": "06:30-09:00",
+                            "activity": "Treino + Devocional",
+                            "icon": "💪"
+                        },
+                        {
+                            "time": "09:00-10:30",
+                            "activity": "Pós-exploração: coleta, persistência",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "10:30-12:00",
+                            "activity": "Pensar como avaliador: o que importa",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "12:00-14:00",
+                            "activity": "Almoço + Descanso",
+                            "icon": "🏠"
+                        },
+                        {
+                            "time": "14:00-17:00",
+                            "activity": "Lab DCPT: cadeia completa",
+                            "icon": "💻"
+                        },
+                        {
+                            "time": "17:00-18:00",
+                            "activity": "Pausa total",
+                            "icon": "☕"
+                        },
+                        {
+                            "time": "18:00-19:00",
+                            "activity": "Inglês",
+                            "icon": "🇺🇸"
+                        },
+                        {
+                            "time": "19:00-20:00",
+                            "activity": "OWASP WSTG (INPV)",
+                            "icon": "🔐"
+                        }
+                    ]
+                },
+                {
+                    "dayOfWeek": "Sexta",
+                    "date": "30/01",
+                    "revision": "Simulação de Prova",
+                    "lab": "Ataque completo sem ajuda",
+                    "evening": "Culto 20:00",
+                    "labType": "review",
+                    "completed": false,
+                    "schedule": [
+                        {
+                            "time": "06:30-09:00",
+                            "activity": "Treino + Devocional",
+                            "icon": "💪"
+                        },
+                        {
+                            "time": "09:00-11:00",
+                            "activity": "Revisão: enum, privesc, fluxo",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "11:00-12:00",
+                            "activity": "Preparar mindset de prova",
+                            "icon": "🧠"
+                        },
+                        {
+                            "time": "12:00-14:00",
+                            "activity": "Almoço + Descanso",
+                            "icon": "🏠"
+                        },
+                        {
+                            "time": "14:00-17:00",
+                            "activity": "Lab DCPT: ataque completo",
+                            "icon": "💻"
+                        },
+                        {
+                            "time": "17:00-18:00",
+                            "activity": "Pausa total",
+                            "icon": "☕"
+                        },
+                        {
+                            "time": "20:00-21:15",
+                            "activity": "Culto",
+                            "icon": "⛪"
+                        }
+                    ]
+                },
+                {
+                    "dayOfWeek": "Sábado",
+                    "date": "31/01",
+                    "revision": "Revisão leve + gaps finais",
+                    "lab": "Opcional",
+                    "evening": "Culto de jovens 20:00",
+                    "labType": "light",
+                    "completed": false,
+                    "schedule": [
+                        {
+                            "time": "09:00-10:30",
+                            "activity": "Revisão leve",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "10:30-12:00",
+                            "activity": "Anotar gaps finais",
+                            "icon": "📝"
+                        },
+                        {
+                            "time": "Tarde",
+                            "activity": "Livre",
+                            "icon": "🎮"
+                        },
+                        {
+                            "time": "20:00",
+                            "activity": "Culto de jovens",
+                            "icon": "⛪"
+                        }
+                    ]
+                },
+                {
+                    "dayOfWeek": "Domingo",
+                    "date": "01/02",
+                    "isRestDay": true,
+                    "revision": "Descanso total",
+                    "lab": "—",
+                    "evening": "Culto 19:15",
+                    "labType": "rest",
+                    "completed": false,
+                    "schedule": [
+                        {
+                            "time": "Manhã",
+                            "activity": "Descanso",
+                            "icon": "😴"
+                        },
+                        {
+                            "time": "Tarde",
+                            "activity": "Tempo com pais",
+                            "icon": "👨‍👩‍👦"
+                        },
+                        {
+                            "time": "19:15",
+                            "activity": "Culto",
+                            "icon": "⛪"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "title": "Semana Final - Pré-DCPT",
+            "subtitle": "Clareza Mental e Confiança",
+            "dateRange": "02-07 Fev",
+            "goal": "Chegar no dia da prova calmo, organizado e consistente",
+            "focus": [
+                "Refazer labs",
+                "Workflow de relatório",
+                "Descanso",
+                "Zero conteúdo novo"
+            ],
+            "labsTarget": "2-3 labs (revisão)",
+            "owasp": [],
+            "color": "#FFD700",
+            "isFinal": true,
+            "examDay": "07/02 (Sábado)",
+            "days": [
+                {
+                    "dayOfWeek": "Segunda",
+                    "date": "02/02",
+                    "revision": "Enumeração limpa",
+                    "lab": "Refazer 1 lab fácil/médio",
+                    "evening": "Evangelismo 19:30",
+                    "labType": "review",
+                    "completed": false,
+                    "schedule": [
+                        {
+                            "time": "06:30-09:00",
+                            "activity": "Treino leve + Devocional",
+                            "icon": "💪"
+                        },
+                        {
+                            "time": "09:00-10:30",
+                            "activity": "Fluxo mental: recon → hipóteses",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "10:30-11:30",
+                            "activity": "Comandos essenciais (terminal)",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "11:30-12:00",
+                            "activity": "Organização de notas",
+                            "icon": "📝"
+                        },
+                        {
+                            "time": "12:00-14:00",
+                            "activity": "Almoço + Descanso",
+                            "icon": "🏠"
+                        },
+                        {
+                            "time": "14:00-16:30",
+                            "activity": "Lab DCPT: refazer sem notas",
+                            "icon": "💻"
+                        },
+                        {
+                            "time": "16:30-18:00",
+                            "activity": "Pausa total",
+                            "icon": "☕"
+                        },
+                        {
+                            "time": "19:30-21:00",
+                            "activity": "Evangelismo",
+                            "icon": "⛪"
+                        }
+                    ]
+                },
+                {
+                    "dayOfWeek": "Terça",
+                    "date": "03/02",
+                    "revision": "Web & decisão",
+                    "lab": "Refazer 1 lab web",
+                    "evening": "Escola Bíblica 19:30",
+                    "labType": "review",
+                    "completed": false,
+                    "schedule": [
+                        {
+                            "time": "06:30-09:00",
+                            "activity": "Treino leve + Devocional",
+                            "icon": "💪"
+                        },
+                        {
+                            "time": "09:00-10:30",
+                            "activity": "SQLi, LFI, XSS - só conceitos",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "10:30-11:30",
+                            "activity": "Revisar erros comuns",
+                            "icon": "📝"
+                        },
+                        {
+                            "time": "11:30-12:00",
+                            "activity": "Organização",
+                            "icon": "📝"
+                        },
+                        {
+                            "time": "12:00-14:00",
+                            "activity": "Almoço + Descanso",
+                            "icon": "🏠"
+                        },
+                        {
+                            "time": "14:00-16:30",
+                            "activity": "Lab DCPT: web sem ajuda",
+                            "icon": "💻"
+                        },
+                        {
+                            "time": "16:30-18:00",
+                            "activity": "Pausa total",
+                            "icon": "☕"
+                        },
+                        {
+                            "time": "19:30-21:00",
+                            "activity": "Escola Bíblica",
+                            "icon": "📖"
+                        }
+                    ]
+                },
+                {
+                    "dayOfWeek": "Quarta",
+                    "date": "04/02",
+                    "revision": "PrivEsc & cadeia",
+                    "lab": "Refazer 1 lab com privesc",
+                    "evening": "Vinha do Mestre 20:20",
+                    "labType": "review",
+                    "completed": false,
+                    "schedule": [
+                        {
+                            "time": "06:30-09:00",
+                            "activity": "Treino leve + Devocional",
+                            "icon": "💪"
+                        },
+                        {
+                            "time": "09:00-10:30",
+                            "activity": "Fluxo mental de privesc",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "10:30-11:30",
+                            "activity": "Pós-exploração: o que importa",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "11:30-12:00",
+                            "activity": "Organização",
+                            "icon": "📝"
+                        },
+                        {
+                            "time": "12:00-14:00",
+                            "activity": "Almoço + Descanso",
+                            "icon": "🏠"
+                        },
+                        {
+                            "time": "14:00-16:30",
+                            "activity": "Lab DCPT: privesc sem checklist",
+                            "icon": "💻"
+                        },
+                        {
+                            "time": "16:30-18:00",
+                            "activity": "Pausa total",
+                            "icon": "☕"
+                        },
+                        {
+                            "time": "20:20-21:30",
+                            "activity": "Vinha do Mestre",
+                            "icon": "⛪"
+                        }
+                    ]
+                },
+                {
+                    "dayOfWeek": "Quinta",
+                    "date": "05/02",
+                    "revision": "Simulação curta",
+                    "lab": "Lab curto (último treino)",
+                    "evening": "Leitura leve OWASP",
+                    "labType": "review",
+                    "completed": false,
+                    "schedule": [
+                        {
+                            "time": "06:30-09:00",
+                            "activity": "Treino leve + Devocional",
+                            "icon": "💪"
+                        },
+                        {
+                            "time": "09:00-10:30",
+                            "activity": "Revisão leve: enum, decisão, privesc",
+                            "icon": "📚"
+                        },
+                        {
+                            "time": "10:30-11:30",
+                            "activity": "Preparar ambiente: Kali, notas",
+                            "icon": "🖥️"
+                        },
+                        {
+                            "time": "11:30-12:00",
+                            "activity": "Organização mental",
+                            "icon": "🧠"
+                        },
+                        {
+                            "time": "12:00-14:00",
+                            "activity": "Almoço + Descanso",
+                            "icon": "🏠"
+                        },
+                        {
+                            "time": "14:00-16:30",
+                            "activity": "Lab DCPT curto (objetivo: confiança)",
+                            "icon": "💻"
+                        },
+                        {
+                            "time": "16:30-18:00",
+                            "activity": "Pausa total",
+                            "icon": "☕"
+                        },
+                        {
+                            "time": "19:00-20:00",
+                            "activity": "Leitura leve OWASP",
+                            "icon": "🔐"
+                        }
+                    ]
+                },
+                {
+                    "dayOfWeek": "Sexta",
+                    "date": "06/02",
+                    "revision": "DESCANSO ATIVO",
+                    "lab": "Zero lab pesado",
+                    "evening": "Culto 20:00 + Dormir cedo",
+                    "labType": "rest",
+                    "completed": false,
+                    "isPreExam": true,
+                    "schedule": [
+                        {
+                            "time": "Manhã",
+                            "activity": "Devocional mais longo",
+                            "icon": "🙏"
+                        },
+                        {
+                            "time": "Manhã",
+                            "activity": "Caminhada leve",
+                            "icon": "🚶"
+                        },
+                        {
+                            "time": "Tarde",
+                            "activity": "Revisar: checklist mental, template relatório",
+                            "icon": "📝"
+                        },
+                        {
+                            "time": "20:00-21:15",
+                            "activity": "Culto",
+                            "icon": "⛪"
+                        },
+                        {
+                            "time": "22:00",
+                            "activity": "Dormir cedo",
+                            "icon": "😴"
+                        }
+                    ]
+                },
+                {
+                    "dayOfWeek": "Sábado",
+                    "date": "07/02",
+                    "revision": "DIA DA PROVA",
+                    "lab": "DCPT EXAM",
+                    "evening": "—",
+                    "labType": "exam",
+                    "completed": false,
+                    "isExamDay": true,
+                    "schedule": [
+                        {
+                            "time": "Antes",
+                            "activity": "Café, água, ambiente organizado",
+                            "icon": "☕"
+                        },
+                        {
+                            "time": "Prova",
+                            "activity": "DCPT - Executar com clareza mental",
+                            "icon": "🎯"
+                        },
+                        {
+                            "time": "Dica",
+                            "activity": "Mente limpa, rotina preservada, confiança",
+                            "icon": "💪"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "dailyRoutine": {
+        "weekday": [
+            {
+                "time": "06:30 – 09:00",
+                "activity": "Treino + Devocional",
+                "icon": "💪"
+            },
+            {
+                "time": "09:00 – 12:00",
+                "activity": "Revisão técnica (Desec)",
+                "icon": "📚"
+            },
+            {
+                "time": "12:00 – 14:00",
+                "activity": "Almoço + casa + descanso",
+                "icon": "🏠"
+            },
+            {
+                "time": "14:00 – 17:00",
+                "activity": "Labs DCPT (bloco principal)",
+                "icon": "💻"
+            },
+            {
+                "time": "17:00 – 18:00",
+                "activity": "Pausa total",
+                "icon": "☕"
+            },
+            {
+                "time": "18:00 – 19:00",
+                "activity": "Inglês",
+                "icon": "🇺🇸"
+            },
+            {
+                "time": "Noite",
+                "activity": "Igreja ou revisão leve",
+                "icon": "⛪"
+            },
+            {
+                "time": "22:30 – 23:00",
+                "activity": "Dormir",
+                "icon": "😴"
+            }
+        ],
+        "weekend": "Sábado: revisão leve + culto jovens 20h. Domingo: descanso + culto 19:15.",
+        "church": {
+            "segunda": "Evangelismo 19:30",
+            "terca": "Escola Bíblica 19:30",
+            "quarta": "Vinha do Mestre 20:20",
+            "sexta": "Culto 20:00",
+            "sabado": "Culto de Jovens 20:00",
+            "domingo": "Culto 19:15"
+        }
+    },
+    "labGoals": {
+        "week1": {
+            "min": 4,
+            "max": 5
+        },
+        "week2": {
+            "min": 5,
+            "max": 6
+        },
+        "week3": {
+            "min": 6,
+            "max": 7
+        },
+        "week4": {
+            "min": 6,
+            "max": 7
+        },
+        "weekFinal": {
+            "min": 2,
+            "max": 3
+        },
+        "total": {
+            "min": 23,
+            "max": 28
+        }
+    },
+    "philosophy": [
+        "Revisão e lab no mesmo dia",
+        "Janeiro não é mês de aprender coisa nova",
+        "DCPT é prova de processo, não de truque",
+        "Erro → correção → repetição",
+        "Clareza sob pressão, não velocidade",
+        "Semana final: proteger o que construiu"
+    ],
+    "examChecklist": {
+        "recon": [
+            "Entendi o contexto do alvo?",
+            "Sei o que é web, infra, serviço?",
+            "Enumerei sem scan pesado primeiro?"
+        ],
+        "infra": [
+            "Quais portas realmente importam?",
+            "Algum banner estranho?",
+            "Versões fazem sentido?",
+            "Respostas inconsistentes?"
+        ],
+        "web": [
+            "Mapeei rotas manualmente?",
+            "Observei headers, cookies, tokens?",
+            "Existe input controlável?",
+            "O erro me diz algo útil?"
+        ],
+        "exploitation": [
+            "Essa falha me dá acesso real?",
+            "Vale insistir ou trocar de vetor?",
+            "Existe encadeamento possível?"
+        ],
+        "privesc": [
+            "Onde estou? (user, permissões)",
+            "Algo fora do padrão?",
+            "Serviços, cron, sudo, binários?",
+            "Configurações fracas?"
+        ],
+        "postExploit": [
+            "Provei impacto?",
+            "Coletei evidências claras?",
+            "Consigo explicar o risco?"
+        ],
+        "report": [
+            "Cada falha tem: descrição, impacto, evidência, mitigação"
+        ]
+    },
+    "examStrategy": {
+        "phase1": {
+            "name": "Recon & Enumeração",
+            "percentage": "40-50%",
+            "focus": [
+                "Entender o alvo",
+                "Mapear superfícies",
+                "Criar hipóteses",
+                "Validar hipóteses"
+            ]
+        },
+        "phase2": {
+            "name": "Exploração",
+            "percentage": "30-40%",
+            "focus": [
+                "Testar falhas prováveis",
+                "Abandonar rápido o que não responde",
+                "Priorizar impacto"
+            ]
+        },
+        "phase3": {
+            "name": "Pós-exploração + Relatório",
+            "percentage": "20%",
+            "focus": [
+                "Provar impacto",
+                "Coletar evidências",
+                "Escrever enquanto executa"
+            ]
+        },
+        "goldenRule": "Se algo não anda em 30-40 minutos, pare, reavalie e mude."
+    }
+}

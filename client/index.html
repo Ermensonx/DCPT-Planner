@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DCPT Study Planner | Organize seus estudos para certificação</title>
+  <meta name="description"
+    content="Aplicativo de organização de estudos para certificação DCPT. Combine Notion, Trello e Pomodoro em um só lugar." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Theme Color -->
+  <meta name="theme-color" content="#0A0A0A" />
+
+  <style>
+    /* Critical CSS for faster initial paint */
+    body {
+      margin: 0;
+      padding: 0;
+      background: #0A0A0A;
+      font-family: 'Inter', sans-serif;
+    }
+
+    #root {
+      min-height: 100vh;
+    }
+
+    /* Loading state */
+    .initial-loader {
+      position: fixed;
+      inset: 0;
+      background: #0A0A0A;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      z-index: 9999;
+    }
+
+    .initial-loader-logo {
+      width: 80px;
+      height: 80px;
+      background: linear-gradient(135deg, #FFC107, #FF8F00);
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 40px;
+      animation: pulse 1.5s infinite;
+    }
+
+    .initial-loader-text {
+      margin-top: 20px;
+      color: #FFC107;
+      font-size: 24px;
+      font-weight: 700;
+    }
+
+    @keyframes pulse {
+
+      0%,
+      100% {
+        transform: scale(1);
+        opacity: 1;
+      }
+
+      50% {
+        transform: scale(1.05);
+        opacity: 0.8;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div id="root">
+    <!-- Initial loader while React boots -->
+    <div class="initial-loader">
+      <div class="initial-loader-logo">🎯</div>
+      <div class="initial-loader-text">DCPT Planner</div>
+    </div>
+  </div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>

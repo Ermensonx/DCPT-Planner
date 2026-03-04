@@ -1,0 +1,501 @@
+{
+    "quotes": [
+        {
+            "id": 1,
+            "text": "Não tente ser um homem de sucesso, mas sim um homem de valor.",
+            "author": "Albert Einstein",
+            "category": "filosofia",
+            "context": "Sobre propósito e significado"
+        },
+        {
+            "id": 2,
+            "text": "A persistência é o caminho do êxito.",
+            "author": "Charles Chaplin",
+            "category": "geral",
+            "context": "Sobre persistência"
+        },
+        {
+            "id": 3,
+            "text": "A vida não examinada não vale a pena ser vivida.",
+            "author": "Sócrates",
+            "category": "filosofia",
+            "context": "Sobre autoconhecimento"
+        },
+        {
+            "id": 4,
+            "text": "A felicidade não está em viver, mas em saber viver.",
+            "author": "Clóvis de Barros Filho",
+            "category": "filosofia",
+            "context": "Sobre a arte de viver"
+        },
+        {
+            "id": 5,
+            "text": "Tudo o que você sempre quis está do outro lado do medo.",
+            "author": "George Addair",
+            "category": "geral",
+            "context": "Sobre coragem"
+        },
+        {
+            "id": 6,
+            "text": "Posso todas as coisas naquele que me fortalece.",
+            "author": "Filipenses 4:13",
+            "category": "biblica",
+            "context": "Sobre força em Deus"
+        },
+        {
+            "id": 7,
+            "text": "Os hackers resolvem problemas e constroem coisas; acreditam na liberdade e na ajuda mútua.",
+            "author": "Eric S. Raymond",
+            "category": "hacking",
+            "context": "Sobre ética hacker"
+        },
+        {
+            "id": 8,
+            "text": "Conhece-te a ti mesmo.",
+            "author": "Sócrates",
+            "category": "filosofia",
+            "context": "Princípio fundamental"
+        },
+        {
+            "id": 9,
+            "text": "O importante não é estar aqui ou ali, mas ser. E ser é uma ciência delicada.",
+            "author": "Clarice Lispector",
+            "category": "filosofia",
+            "context": "Sobre existência"
+        },
+        {
+            "id": 10,
+            "text": "Porque eu, o Senhor teu Deus, te tomo pela tua mão direita; e te digo: Não temas, eu te ajudo.",
+            "author": "Isaías 41:13",
+            "category": "biblica",
+            "context": "Sobre confiança em Deus"
+        },
+        {
+            "id": 11,
+            "text": "A informação quer ser livre.",
+            "author": "Stewart Brand",
+            "category": "hacking",
+            "context": "Sobre acesso à informação"
+        },
+        {
+            "id": 12,
+            "text": "O homem é do tamanho do seu sonho.",
+            "author": "Fernando Pessoa",
+            "category": "filosofia",
+            "context": "Sobre ambição"
+        },
+        {
+            "id": 13,
+            "text": "A mente é tudo. Você se torna aquilo que pensa.",
+            "author": "Buda",
+            "category": "filosofia",
+            "context": "Sobre mentalidade"
+        },
+        {
+            "id": 14,
+            "text": "Porque sou eu que conheço os planos que tenho para vocês, planos de fazê-los prosperar e não de lhes causar dano.",
+            "author": "Jeremias 29:11",
+            "category": "biblica",
+            "context": "Sobre os planos de Deus"
+        },
+        {
+            "id": 15,
+            "text": "O único modo de fazer um excelente trabalho é amar o que você faz.",
+            "author": "Steve Jobs",
+            "category": "geral",
+            "context": "Sobre paixão pelo trabalho"
+        },
+        {
+            "id": 16,
+            "text": "O que não me mata me fortalece.",
+            "author": "Friedrich Nietzsche",
+            "category": "filosofia",
+            "context": "Sobre resiliência"
+        },
+        {
+            "id": 17,
+            "text": "Ninguém educa ninguém, ninguém educa a si mesmo, os homens se educam entre si.",
+            "author": "Paulo Freire",
+            "category": "filosofia",
+            "context": "Sobre educação"
+        },
+        {
+            "id": 18,
+            "text": "Confie no Senhor de todo o seu coração e não se apoie na sua própria inteligência.",
+            "author": "Provérbios 3:5",
+            "category": "biblica",
+            "context": "Sobre fé"
+        },
+        {
+            "id": 19,
+            "text": "A verdadeira segurança vem de entender o sistema completamente.",
+            "author": "Bruce Schneier",
+            "category": "hacking",
+            "context": "Sobre segurança"
+        },
+        {
+            "id": 20,
+            "text": "A felicidade é encontrar algo que você ama fazer e trabalhar nisso.",
+            "author": "Clóvis de Barros Filho",
+            "category": "filosofia",
+            "context": "Sobre trabalho e propósito"
+        },
+        {
+            "id": 21,
+            "text": "Disciplina é a ponte entre metas e conquistas.",
+            "author": "Jim Rohn",
+            "category": "fitness",
+            "context": "Sobre disciplina"
+        },
+        {
+            "id": 22,
+            "text": "O Senhor é o meu pastor; nada me faltará.",
+            "author": "Salmo 23:1",
+            "category": "biblica",
+            "context": "Sobre provisão divina"
+        },
+        {
+            "id": 23,
+            "text": "Pense como um homem de ação, aja como um homem de pensamento.",
+            "author": "Henri Bergson",
+            "category": "filosofia",
+            "context": "Sobre equilíbrio"
+        },
+        {
+            "id": 24,
+            "text": "O corpo alcança o que a mente acredita.",
+            "author": "Anônimo",
+            "category": "fitness",
+            "context": "Sobre mindset no treino"
+        },
+        {
+            "id": 25,
+            "text": "A vida sem reflexão não merece ser vivida.",
+            "author": "Clóvis de Barros Filho",
+            "category": "filosofia",
+            "context": "Sobre viver conscientemente"
+        },
+        {
+            "id": 26,
+            "text": "Não vos conformeis com este mundo, mas transformai-vos pela renovação da vossa mente.",
+            "author": "Romanos 12:2",
+            "category": "biblica",
+            "context": "Sobre transformação"
+        },
+        {
+            "id": 27,
+            "text": "O pensamento é a semente da ação.",
+            "author": "Ralph Waldo Emerson",
+            "category": "filosofia",
+            "context": "Sobre causa e efeito"
+        },
+        {
+            "id": 28,
+            "text": "Seja a mudança que você quer ver no mundo.",
+            "author": "Mahatma Gandhi",
+            "category": "filosofia",
+            "context": "Sobre responsabilidade pessoal"
+        },
+        {
+            "id": 29,
+            "text": "Em todas as coisas somos mais que vencedores por aquele que nos amou.",
+            "author": "Romanos 8:37",
+            "category": "biblica",
+            "context": "Sobre vitória"
+        },
+        {
+            "id": 30,
+            "text": "O hacker é alguém que gosta de resolver problemas e ultrapassar limites.",
+            "author": "Richard Stallman",
+            "category": "hacking",
+            "context": "Sobre mentalidade hacker"
+        },
+        {
+            "id": 31,
+            "text": "A única forma de fazer grandes coisas é amar o que se faz.",
+            "author": "Steve Jobs",
+            "category": "geral",
+            "context": "Sobre paixão"
+        },
+        {
+            "id": 32,
+            "text": "O sucesso não é final, o fracasso não é fatal: é a coragem de continuar que conta.",
+            "author": "Winston Churchill",
+            "category": "geral",
+            "context": "Sobre perseverança"
+        },
+        {
+            "id": 33,
+            "text": "Tudo posso naquele que me fortalece.",
+            "author": "Filipenses 4:13",
+            "category": "biblica",
+            "context": "Sobre força divina"
+        },
+        {
+            "id": 34,
+            "text": "Nós somos aquilo que fazemos repetidamente. Excelência, então, não é um ato, mas um hábito.",
+            "author": "Aristóteles",
+            "category": "filosofia",
+            "context": "Sobre hábitos"
+        },
+        {
+            "id": 35,
+            "text": "A dor que sente hoje é a força que terá amanhã.",
+            "author": "Anônimo",
+            "category": "fitness",
+            "context": "Sobre superação no treino"
+        },
+        {
+            "id": 36,
+            "text": "A alegria do Senhor é a nossa força.",
+            "author": "Neemias 8:10",
+            "category": "biblica",
+            "context": "Sobre alegria e força"
+        },
+        {
+            "id": 37,
+            "text": "Só sei que nada sei.",
+            "author": "Sócrates",
+            "category": "filosofia",
+            "context": "Sobre humildade intelectual"
+        },
+        {
+            "id": 38,
+            "text": "A maior glória não está em nunca cair, mas em levantar-se a cada queda.",
+            "author": "Confúcio",
+            "category": "filosofia",
+            "context": "Sobre resiliência"
+        },
+        {
+            "id": 39,
+            "text": "Entrega o teu caminho ao Senhor, confia nele e ele tudo fará.",
+            "author": "Salmo 37:5",
+            "category": "biblica",
+            "context": "Sobre confiança"
+        },
+        {
+            "id": 40,
+            "text": "Pense duas vezes antes de correr código que você não entende.",
+            "author": "Sabedoria Hacker",
+            "category": "hacking",
+            "context": "Sobre segurança de código"
+        },
+        {
+            "id": 41,
+            "text": "A educação é a arma mais poderosa que você pode usar para mudar o mundo.",
+            "author": "Nelson Mandela",
+            "category": "geral",
+            "context": "Sobre educação"
+        },
+        {
+            "id": 42,
+            "text": "Não existe um caminho para a felicidade. A felicidade é o caminho.",
+            "author": "Clóvis de Barros Filho",
+            "category": "filosofia",
+            "context": "Sobre felicidade"
+        },
+        {
+            "id": 43,
+            "text": "Buscai primeiro o Reino de Deus e a sua justiça, e todas essas coisas vos serão acrescentadas.",
+            "author": "Mateus 6:33",
+            "category": "biblica",
+            "context": "Sobre prioridades"
+        },
+        {
+            "id": 44,
+            "text": "A simplicidade é a sofisticação máxima.",
+            "author": "Leonardo da Vinci",
+            "category": "filosofia",
+            "context": "Sobre simplicidade"
+        },
+        {
+            "id": 45,
+            "text": "Não treino até não conseguir mais. Treino até não conseguir errar.",
+            "author": "Kobe Bryant",
+            "category": "fitness",
+            "context": "Sobre perfeição"
+        },
+        {
+            "id": 46,
+            "text": "O temor do Senhor é o princípio da sabedoria.",
+            "author": "Provérbios 9:10",
+            "category": "biblica",
+            "context": "Sobre sabedoria"
+        },
+        {
+            "id": 47,
+            "text": "A mente que se abre a uma nova ideia jamais volta ao seu tamanho original.",
+            "author": "Albert Einstein",
+            "category": "filosofia",
+            "context": "Sobre crescimento mental"
+        },
+        {
+            "id": 48,
+            "text": "O único limite para nossa realização de amanhã são as dúvidas de hoje.",
+            "author": "Franklin D. Roosevelt",
+            "category": "geral",
+            "context": "Sobre confiança"
+        },
+        {
+            "id": 49,
+            "text": "A vida começa onde a sua zona de conforto termina.",
+            "author": "Neale Donald Walsch",
+            "category": "geral",
+            "context": "Sobre crescimento"
+        },
+        {
+            "id": 50,
+            "text": "Sede fortes e corajosos, não temais, pois o Senhor Deus está convosco.",
+            "author": "Josué 1:9",
+            "category": "biblica",
+            "context": "Sobre coragem"
+        },
+        {
+            "id": 51,
+            "text": "Conhecer os outros é inteligência; conhecer a si mesmo é verdadeira sabedoria.",
+            "author": "Lao Tzu",
+            "category": "filosofia",
+            "context": "Sobre autoconhecimento"
+        },
+        {
+            "id": 52,
+            "text": "Não corra atrás das borboletas. Cuide do jardim e elas virão até você.",
+            "author": "Mário Quintana",
+            "category": "filosofia",
+            "context": "Sobre foco"
+        },
+        {
+            "id": 53,
+            "text": "Os limites só existem se você deixá-los existir.",
+            "author": "Anônimo",
+            "category": "fitness",
+            "context": "Sobre superar limites"
+        },
+        {
+            "id": 54,
+            "text": "Lança o teu pão sobre as águas, porque depois de muitos dias o acharás.",
+            "author": "Eclesiastes 11:1",
+            "category": "biblica",
+            "context": "Sobre generosidade"
+        },
+        {
+            "id": 55,
+            "text": "Aquele que não conhece a sua história está fadado a repeti-la.",
+            "author": "George Santayana",
+            "category": "filosofia",
+            "context": "Sobre aprender com o passado"
+        },
+        {
+            "id": 56,
+            "text": "Ser feliz não é ter tudo, é agradecer por tudo que se tem.",
+            "author": "Clóvis de Barros Filho",
+            "category": "filosofia",
+            "context": "Sobre gratidão"
+        },
+        {
+            "id": 57,
+            "text": "Coragem não é a ausência do medo, mas o triunfo sobre ele.",
+            "author": "Nelson Mandela",
+            "category": "geral",
+            "context": "Sobre coragem"
+        },
+        {
+            "id": 58,
+            "text": "Ora, a fé é a certeza daquilo que esperamos e a prova das coisas que não vemos.",
+            "author": "Hebreus 11:1",
+            "category": "biblica",
+            "context": "Sobre fé"
+        },
+        {
+            "id": 59,
+            "text": "A melhor maneira de prever o futuro é criá-lo.",
+            "author": "Peter Drucker",
+            "category": "geral",
+            "context": "Sobre ação"
+        },
+        {
+            "id": 60,
+            "text": "Quem olha para fora, sonha. Quem olha para dentro, desperta.",
+            "author": "Carl Jung",
+            "category": "filosofia",
+            "context": "Sobre introspecção"
+        },
+        {
+            "id": 61,
+            "text": "Todo sistema tem uma vulnerabilidade. A questão é saber encontrá-la.",
+            "author": "Kevin Mitnick",
+            "category": "hacking",
+            "context": "Sobre pentest"
+        },
+        {
+            "id": 62,
+            "text": "A paciência é amarga, mas seu fruto é doce.",
+            "author": "Jean-Jacques Rousseau",
+            "category": "filosofia",
+            "context": "Sobre paciência"
+        },
+        {
+            "id": 63,
+            "text": "Porque Deus não nos deu o espírito de covardia, mas de fortaleza, de amor e de sabedoria.",
+            "author": "2 Timóteo 1:7",
+            "category": "biblica",
+            "context": "Sobre coragem e amor"
+        },
+        {
+            "id": 64,
+            "text": "A vida é movimento. Se você não está se movendo, está morrendo.",
+            "author": "Anônimo",
+            "category": "fitness",
+            "context": "Sobre movimento"
+        },
+        {
+            "id": 65,
+            "text": "A verdade vos libertará.",
+            "author": "João 8:32",
+            "category": "biblica",
+            "context": "Sobre liberdade"
+        },
+        {
+            "id": 66,
+            "text": "Não basta conquistar a sabedoria, é preciso usá-la.",
+            "author": "Cícero",
+            "category": "filosofia",
+            "context": "Sobre aplicar conhecimento"
+        },
+        {
+            "id": 67,
+            "text": "A diferença entre ordinário e extraordinário é esse pequeno extra.",
+            "author": "Jimmy Johnson",
+            "category": "fitness",
+            "context": "Sobre esforço extra"
+        },
+        {
+            "id": 68,
+            "text": "Vigiai e orai para não cairdes em tentação.",
+            "author": "Mateus 26:41",
+            "category": "biblica",
+            "context": "Sobre vigilância"
+        },
+        {
+            "id": 69,
+            "text": "A segurança é uma jornada, não um destino.",
+            "author": "Sabedoria Hacker",
+            "category": "hacking",
+            "context": "Sobre processo contínuo"
+        },
+        {
+            "id": 70,
+            "text": "Fazer o simples é fazer o extraordinário.",
+            "author": "Clóvis de Barros Filho",
+            "category": "filosofia",
+            "context": "Sobre simplicidade"
+        }
+    ],
+    "categories": [
+        "hacking",
+        "filosofia",
+        "fitness",
+        "geral",
+        "biblica"
+    ]
+}

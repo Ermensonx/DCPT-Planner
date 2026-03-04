@@ -1,0 +1,9 @@
+{
+  "sessions": [],
+  "settings": {
+    "workDuration": 25,
+    "shortBreak": 5,
+    "longBreak": 15,
+    "sessionsBeforeLongBreak": 4
+  }
+}
